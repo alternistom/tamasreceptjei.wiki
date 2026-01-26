@@ -1,5 +1,7 @@
 <img width="785" height="1047" alt="image" src="https://github.com/user-attachments/assets/e2de892d-9243-4748-accc-b8c6f4668b3c" />
 
+[Start 45-minute timer](intent://timer#Intent;action=android.intent.action.SET_TIMER;S.android.intent.extra.alarm.MESSAGE=45%20min%20timer;i.android.intent.extra.alarm.LENGTH=2700;B.android.intent.extra.alarm.SKIP_UI=true;end)
+
 **Forrás:** [https://www.youtube.com/watch?v=UkRFYC2lqEs](https://www.youtube.com/watch?v=UkRFYC2lqEs)
 
 **Kovász feletetése (RG) 6-8 órával kezdés előtt**

@@ -1,4 +1,4 @@
-[![image.png](http://recept.app.fabiantamas.hu/uploads/images/gallery/2026-01/scaled-1680-/KrPBtwZR0XyttR5i-image.png)](http://recept.app.fabiantamas.hu/uploads/images/gallery/2026-01/KrPBtwZR0XyttR5i-image.png)
+<img width="785" height="1047" alt="image" src="https://github.com/user-attachments/assets/e2de892d-9243-4748-accc-b8c6f4668b3c" />
 
 **Forrás:** [https://www.youtube.com/watch?v=UkRFYC2lqEs](https://www.youtube.com/watch?v=UkRFYC2lqEs)
 
